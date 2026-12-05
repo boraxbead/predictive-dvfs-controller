@@ -1,0 +1,9 @@
+# Simulation outputs
+dvfs_sim
+dvfs_sim.exe
+dvfs.vcd
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
